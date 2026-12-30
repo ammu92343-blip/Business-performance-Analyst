@@ -1,14 +1,16 @@
 ## 👋Welcome to My Data Analytics Portfolio
 Hi, I'm Abhinavya Sannoju
-🎯Aspiring Data Analyst | SQL | Power Query Editor | Power BI | Excel
+## 🎯Aspiring Data Analyst | SQL | Power Query Editor | 
+## Power BI | Excel
 
 ## About Me
-I'm aspiring Data Analyst passionate about transforming raw data into meaningful insights
+I'm aspiring Data Analyst passionate about transforming raw data intomeaningful insights
 that support better business decisions.
 
 I enjoy exploring datasets , identifing the patterns , investigating business performance using data.
 
 ## Featured Projects
+
 1.Classic models sales analysis using MySql
 - Explored and analysed sales data using MySql.
 - Investigated sales performance and business trends.
@@ -20,9 +22,9 @@ I enjoy exploring datasets , identifing the patterns , investigating business pe
 - Designed user-friendly dashboards to communicate findings and support data-driven decisions.
 
 ## Connect With Me
-GitHub :
-Linkedln :
-E-mail : ammu92343@gmail.com
+## GitHub :
+## Linkedln :
+## E-mail : ammu92343@gmail.com
 
 
 
