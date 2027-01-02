@@ -7,6 +7,7 @@ and MySQL.
 ## Dataset source
 - DATASET : Classic Model sample database
 - Source : Kaggle
+- Link: kaggle.com/datasets/kyanyoga/sample-sales-data
 - Database : MySQL
 
 ## Business Analysis
